@@ -1,0 +1,100 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "role": "ADMIN",
+            "name": "David Miller",
+            "email": "admin@ems.com",
+            "avatar": "https://ui-avatars.com/api/?name=David+Miller&background=6366f1&color=fff&size=128"
+        },
+        {
+            "id": 2,
+            "role": "HR",
+            "name": "Sarah Jenkins",
+            "email": "hr@ems.com",
+            "avatar": "https://ui-avatars.com/api/?name=Sarah+Jenkins&background=ec4899&color=fff&size=128"
+        },
+        {
+            "id": 3,
+            "role": "EMPLOYEE",
+            "name": "Krishna NMD",
+            "email": "krishna@ems.com",
+            "avatar": "https://ui-avatars.com/api/?name=Krishna+NMD&background=10b981&color=fff&size=128"
+        }
+    ],
+    "employees": [
+        {
+            "id": "EMP001",
+            "name": "John Doe",
+            "designation": "Software Engineer",
+            "department": "Engineering",
+            "salary": 85000,
+            "status": "Active",
+            "dateJoined": "2023-01-15",
+            "avatar": "https://ui-avatars.com/api/?name=John+Doe&background=10b981&color=fff&size=128"
+        },
+        {
+            "id": "EMP002",
+            "name": "Jane Smith",
+            "designation": "Product Manager",
+            "department": "Product",
+            "salary": 95000,
+            "status": "Active",
+            "dateJoined": "2023-02-01",
+            "avatar": "https://ui-avatars.com/api/?name=Jane+Smith&background=8b5cf6&color=fff&size=128"
+        },
+        {
+            "id": "EMP003",
+            "name": "Mike Johnson",
+            "designation": "HR Specialist",
+            "department": "Human Resources",
+            "salary": 65000,
+            "status": "On Leave",
+            "dateJoined": "2023-03-10",
+            "avatar": "https://ui-avatars.com/api/?name=Mike+Johnson&background=f59e0b&color=fff&size=128"
+        },
+        {
+            "id": "EMP004",
+            "name": "Emily Wilson",
+            "designation": "UX Designer",
+            "department": "Design",
+            "salary": 78000,
+            "status": "Active",
+            "dateJoined": "2023-04-05",
+            "avatar": "https://ui-avatars.com/api/?name=Emily+Wilson&background=ec4899&color=fff&size=128"
+        },
+        {
+            "id": "EMP005",
+            "name": "Chris Brown",
+            "designation": "DevOps Engineer",
+            "department": "Engineering",
+            "salary": 90000,
+            "status": "Inactive",
+            "dateJoined": "2022-11-20",
+            "avatar": "https://ui-avatars.com/api/?name=Chris+Brown&background=ef4444&color=fff&size=128"
+        },
+        {
+            "id": "EMP006",
+            "name": "Anna White",
+            "designation": "Marketing Lead",
+            "department": "Marketing",
+            "salary": 72000,
+            "status": "Active",
+            "dateJoined": "2023-05-12",
+            "avatar": "https://ui-avatars.com/api/?name=Anna+White&background=06b6d4&color=fff&size=128"
+        }
+    ],
+    "stats": {
+        "totalEmployees": 45,
+        "activeEmployees": 42,
+        "onLeave": 2,
+        "newHires": 5
+    },
+    "departments": [
+        "Engineering",
+        "Product",
+        "Design",
+        "Human Resources",
+        "Marketing"
+    ]
+}
