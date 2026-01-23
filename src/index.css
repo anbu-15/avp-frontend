@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-gradient-from: #f8fafc;
+    --bg-gradient-via: #e2e8f0;
+    --bg-gradient-to: #e0e7ff;
+    --text-primary: #0f172a;
+
+    /* Glass Vars Light */
+    --glass-panel-bg: rgba(255, 255, 255, 0.7);
+    --glass-panel-border: rgba(255, 255, 255, 0.4);
+    --glass-card-bg: rgba(255, 255, 255, 0.5);
+    --glass-card-border: rgba(255, 255, 255, 0.3);
+  }
+
+  :root.dark {
+    --bg-gradient-from: #0f172a;
+    --bg-gradient-via: #1e293b;
+    --bg-gradient-to: #312e81;
+    --text-primary: #ffffff;
+
+    /* Glass Vars Dark */
+    --glass-panel-bg: rgba(255, 255, 255, 0.1);
+    --glass-panel-border: rgba(255, 255, 255, 0.2);
+    --glass-card-bg: rgba(255, 255, 255, 0.05);
+    --glass-card-border: rgba(255, 255, 255, 0.1);
+  }
+
+  body {
+    @apply min-h-screen font-sans antialiased overflow-x-hidden transition-colors duration-300;
+    background-image: linear-gradient(to bottom right, var(--bg-gradient-from), var(--bg-gradient-via), var(--bg-gradient-to));
+    color: var(--text-primary);
+  }
+}
+
+@layer components {
+
+  /* Dynamic Glass Panel */
+  .glass-panel {
+    @apply shadow-xl backdrop-blur-lg;
+    background-color: var(--glass-panel-bg);
+    border: 1px solid var(--glass-panel-border);
+  }
+
+  /* Dynamic Glass Card */
+  .glass-card {
+    @apply shadow-lg backdrop-blur-md transition-all duration-300;
+    background-color: var(--glass-card-bg);
+    border: 1px solid var(--glass-card-border);
+  }
+
+  .glass-card:hover {
+    background-color: color-mix(in srgb, var(--glass-card-bg), white 10%);
+    /* Slight brighten on hover */
+  }
+
+  /* Dynamic Glass Input */
+  .glass-input {
+    @apply rounded-lg px-4 py-2 backdrop-blur-sm transition-all focus:outline-none focus:ring-2;
+    background-color: var(--glass-card-bg);
+    border: 1px solid var(--glass-card-border);
+    color: var(--text-primary);
+  }
+
+  .glass-input::placeholder {
+    @apply text-slate-400;
+  }
+
+  .glass-input:focus {
+    @apply ring-indigo-500/50;
+  }
+
+  .glass-button {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-300 active:scale-95;
+  }
+
+  .glass-button-primary {
+    @apply bg-indigo-600 hover:bg-indigo-500 shadow-lg shadow-indigo-500/30 text-white;
+  }
+
+  .glass-button-ghost {
+    @apply hover:bg-white/10;
+    color: var(--text-primary);
+    opacity: 0.8;
+  }
+
+  .glass-button-ghost:hover {
+    opacity: 1;
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 128, 0.5);
+}
